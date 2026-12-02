@@ -1,0 +1,20 @@
+{
+  "master_seed": 20261125,
+  "numpy_version": "2.2.6",
+  "methods": [
+    "uncoded",
+    "hamming",
+    "ldpc"
+  ],
+  "p_values": [
+    0.0,
+    0.01,
+    0.05
+  ],
+  "nonzero_trials": 1,
+  "zero_trials": 1,
+  "image_sha256": "ac29ede9c11b8500e511f0dadabefd40c3f9de01681ae16acc7fce00d5440de6",
+  "matrix_sha256": "7f99c987293300245ee3d28c5a81c389968b3d68b3bd104a516ce2f0df4c398e",
+  "decoder": "flooding log-domain sum-product, zero-syndrome stop, maximum 50 iterations",
+  "rng": "PCG64(SeedSequence([master_seed, method_index, p_index, trial_index]).generate_state(1, dtype=uint64)[0])"
+}
