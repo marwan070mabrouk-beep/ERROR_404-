@@ -23,6 +23,7 @@ Figures and the summary table can be rebuilt from the stored results in seconds:
 | `calibrate.py` | Measures the LDPC error-rate table used by the allocator |
 | `experiments.py` | Full experiment, all cores (`--quick` for a short pass) |
 | `figures.py` | Figures and `results/summary.csv` |
+| `drone_experiments.py`, `drone_figures.py` | Drone / disaster case study (E6), results in `results/drone/` |
 | `paper/` | The paper (Word) |
 | `results/` | `trials.csv` (every trial), `summary.csv`, `ldpc_calibration.json`, `figures/` |
 
@@ -46,3 +47,25 @@ Limits to state in the paper: UEP raises the total payload BER and gives up exac
 Part of the LDPC gain comes from adapting the rate and dropping low planes: against the best single-code
 profile (20 trials) the UEP advantage at p = 0.05 is 3.6 dB for LDPC and 4.4 dB for Hamming.
 Below p = 0.02 the long LDPC code needs no UEP. Its allocation there only reflects ties in the error table.
+
+## Drone / disaster case study (E6)
+A drone sends a 256 x 256 grayscale thumbnail of a disaster area over a one-way noisy link.
+Three aerial images (`images/flood.png`, `collapse.png`, `fire.png`; sources and licenses in
+`images/DRONE_IMAGE_SOURCES.md`), seven schemes, p in {0, 0.001, 0.0025, 0.005, 0.01, 0.02, 0.05, 0.10},
+100 trials per point, and the same channel noise for every scheme in a trial.
+
+```
+python drone_experiments.py      # about 30 min, writes results/drone/trials.csv
+python drone_figures.py          # tables summary_<image>.csv, psnr_vs_p.png, ssim_vs_p.png, image grids
+```
+
+Flood image, PSNR in dB (full tables in `results/drone/`, summary in `results/drone/DRONE_RESULTS.md`):
+
+| p | Hamming (7,4) | LDPC (28,16) | UEP fixed, Rep-3 on 3 MSBs | LDPC (896,512) | UEP adaptive, LDPC |
+|---|---|---|---|---|---|
+| 0.0025 | 47.1 | 50.1 | 47.1 | error-free | 59.6 |
+| 0.05 | 21.9 | 21.7 | 25.8 | 29.9 | 48.6 |
+| 0.10 | 16.6 | 16.0 | 20.2 | 15.0 | 38.1 |
+
+Hamming and the fixed UEP profile cross at p = 0.0025, as predicted (p* = 0.0026).
+The flood image is CC BY 2.0 (U.S. Department of Agriculture, Wikimedia Commons); credit it when reusing.

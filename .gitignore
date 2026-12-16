@@ -3,3 +3,5 @@ __pycache__/
 results/quick.csv
 results/run.log
 .venv/
+results/drone/quick.csv
+results/drone/run_log.txt
