@@ -25,7 +25,8 @@ Figures and the summary table can be rebuilt from the stored results in seconds:
 | `figures.py` | Figures and `results/summary.csv` |
 | `drone_experiments.py`, `drone_figures.py` | Drone / disaster case study (E6), results in `results/drone/` |
 | `matlab/` | Independent MATLAB implementation of fixed UEP and uncoded transmission, its results, and `compare_with_python.py` |
-| `paper/` | The paper (Word) and `make_paper.js`, which rebuilds it from the results (`node paper/make_paper.js . out.docx`, needs the npm package `docx`) |
+| `explainer/` | `UEP_paper_explained.pdf`: the whole paper explained from scratch for the team, with likely examiner questions |
+| `paper/` | The paper (Word) and `make_paper.js`, which rebuilds it from the results (`node paper/make_paper.js . out.docx` then `python paper/finish_docx.py out.docx`; needs the npm package `docx`) |
 | `results/` | `trials.csv` (every trial), `summary.csv`, `ldpc_calibration.json`, `figures/` |
 
 ## Assumptions

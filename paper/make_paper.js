@@ -17,31 +17,31 @@ const TEXT_W = 9360;                  // 6.5 in
 
 // ------------------------------------------------------------------ citations (IEEE order of first use)
 const REFS = {
-  hamming: 'R. W. Hamming, "Error detecting and error correcting codes," Bell Syst. Tech. J., vol. 29, no. 2, pp. 147–160, Apr. 1950.',
-  gallager: 'R. G. Gallager, "Low-density parity-check codes," IRE Trans. Inf. Theory, vol. IT-8, no. 1, pp. 21–28, Jan. 1962.',
-  mackay: 'D. J. C. MacKay, "Good error-correcting codes based on very sparse matrices," IEEE Trans. Inf. Theory, vol. 45, no. 2, pp. 399–431, Mar. 1999.',
-  andrews: 'K. S. Andrews, D. Divsalar, S. Dolinar, J. Hamkins, C. R. Jones, and F. Pollara, "The development of turbo and LDPC codes for deep-space applications," Proc. IEEE, vol. 95, no. 11, pp. 2142–2156, Nov. 2007.',
-  kudekar: 'T. Richardson and S. Kudekar, "Design of low-density parity check codes for 5G new radio," IEEE Commun. Mag., vol. 56, no. 3, pp. 28–34, Mar. 2018.',
-  masnick: 'B. Masnick and J. Wolf, "On linear unequal error protection codes," IEEE Trans. Inf. Theory, vol. IT-13, no. 4, pp. 600–607, Oct. 1967.',
-  albanese: 'A. Albanese, J. Blömer, J. Edmonds, M. Luby, and M. Sudan, "Priority encoding transmission," IEEE Trans. Inf. Theory, vol. 42, no. 6, pp. 1737–1744, Nov. 1996.',
-  hagenauer: 'J. Hagenauer, "Rate-compatible punctured convolutional codes (RCPC codes) and their applications," IEEE Trans. Commun., vol. 36, no. 4, pp. 389–400, Apr. 1988.',
-  rahnavard: 'N. Rahnavard, H. Pishro-Nik, and F. Fekri, "Unequal error protection using partially regular LDPC codes," IEEE Trans. Commun., vol. 55, no. 3, pp. 387–391, Mar. 2007.',
-  pan: 'X. Pan, A. H. Banihashemi, and A. Cuhadar, "Progressive transmission of images over fading channels using rate-compatible LDPC codes," IEEE Trans. Image Process., vol. 15, no. 12, pp. 3627–3635, Dec. 2006.',
-  bourts: 'E. Bourtsoulatze, D. B. Kurka, and D. Gündüz, "Deep joint source-channel coding for wireless image transmission," IEEE Trans. Cogn. Commun. Netw., vol. 5, no. 3, pp. 567–579, Sep. 2019.',
-  fayaz: 'N. Fayaz, A. Shreshtha, S. R. Sarangi, R. K. Mallik, and B. Lall, "Semantic-aided image transmission system with unequal error protection for next-generation communication networks," in Proc. IEEE Wireless Commun. Netw. Conf. (WCNC), Dubai, UAE, 2024, pp. 1–6.',
-  lin: 'S. Lin and D. J. Costello, Error Control Coding, 2nd ed. Upper Saddle River, NJ, USA: Pearson Prentice Hall, 2004.',
-  cover: 'T. M. Cover and J. A. Thomas, Elements of Information Theory, 2nd ed. Hoboken, NJ, USA: Wiley, 2006.',
+  hamming: 'R. W. Hamming, "Error detecting and error correcting codes," *Bell Syst. Tech. J.*, vol. 29, no. 2, pp. 147–160, Apr. 1950.',
+  gallager: 'R. G. Gallager, "Low-density parity-check codes," *IRE Trans. Inf. Theory*, vol. IT-8, no. 1, pp. 21–28, Jan. 1962.',
+  mackay: 'D. J. C. MacKay, "Good error-correcting codes based on very sparse matrices," *IEEE Trans. Inf. Theory*, vol. 45, no. 2, pp. 399–431, Mar. 1999.',
+  andrews: 'K. S. Andrews, D. Divsalar, S. Dolinar, J. Hamkins, C. R. Jones, and F. Pollara, "The development of turbo and LDPC codes for deep-space applications," *Proc. IEEE*, vol. 95, no. 11, pp. 2142–2156, Nov. 2007.',
+  kudekar: 'T. Richardson and S. Kudekar, "Design of low-density parity check codes for 5G new radio," *IEEE Commun. Mag.*, vol. 56, no. 3, pp. 28–34, Mar. 2018.',
+  masnick: 'B. Masnick and J. Wolf, "On linear unequal error protection codes," *IEEE Trans. Inf. Theory*, vol. IT-13, no. 4, pp. 600–607, Oct. 1967.',
+  albanese: 'A. Albanese, J. Blömer, J. Edmonds, M. Luby, and M. Sudan, "Priority encoding transmission," *IEEE Trans. Inf. Theory*, vol. 42, no. 6, pp. 1737–1744, Nov. 1996.',
+  hagenauer: 'J. Hagenauer, "Rate-compatible punctured convolutional codes (RCPC codes) and their applications," *IEEE Trans. Commun.*, vol. 36, no. 4, pp. 389–400, Apr. 1988.',
+  rahnavard: 'N. Rahnavard, H. Pishro-Nik, and F. Fekri, "Unequal error protection using partially regular LDPC codes," *IEEE Trans. Commun.*, vol. 55, no. 3, pp. 387–391, Mar. 2007.',
+  pan: 'X. Pan, A. H. Banihashemi, and A. Cuhadar, "Progressive transmission of images over fading channels using rate-compatible LDPC codes," *IEEE Trans. Image Process.*, vol. 15, no. 12, pp. 3627–3635, Dec. 2006.',
+  bourts: 'E. Bourtsoulatze, D. B. Kurka, and D. Gündüz, "Deep joint source-channel coding for wireless image transmission," *IEEE Trans. Cogn. Commun. Netw.*, vol. 5, no. 3, pp. 567–579, Sep. 2019.',
+  fayaz: 'N. Fayaz, A. Shreshtha, S. R. Sarangi, R. K. Mallik, and B. Lall, "Semantic-aided image transmission system with unequal error protection for next-generation communication networks," in *Proc. IEEE Wireless Commun. Netw. Conf. (WCNC)*, Dubai, UAE, 2024, pp. 1–6.',
+  lin: 'S. Lin and D. J. Costello, *Error Control Coding*, 2nd ed. Upper Saddle River, NJ, USA: Pearson Prentice Hall, 2004.',
+  cover: 'T. M. Cover and J. A. Thomas, *Elements of Information Theory*, 2nd ed. Hoboken, NJ, USA: Wiley, 2006.',
   nasa: 'NASA/JPL-Caltech, "High-resolution still image of Perseverance\'s landing," Photojournal PIA24428, Feb. 2021. Accessed: Dec. 16, 2026. [Online]. Available: https://science.nasa.gov/photojournal/high-resolution-still-image-of-perseverances-landing',
-  wang: 'Z. Wang, A. C. Bovik, H. R. Sheikh, and E. P. Simoncelli, "Image quality assessment: From error visibility to structural similarity," IEEE Trans. Image Process., vol. 13, no. 4, pp. 600–612, Apr. 2004.',
-  hore: 'A. Horé and D. Ziou, "Image quality metrics: PSNR vs. SSIM," in Proc. 20th Int. Conf. Pattern Recognit. (ICPR), Istanbul, Turkey, 2010, pp. 2366–2369.',
-  peg: 'X.-Y. Hu, E. Eleftheriou, and D. M. Arnold, "Regular and irregular progressive edge-growth Tanner graphs," IEEE Trans. Inf. Theory, vol. 51, no. 1, pp. 386–398, Jan. 2005.',
-  richardson01: 'T. J. Richardson and R. L. Urbanke, "The capacity of low-density parity-check codes under message-passing decoding," IEEE Trans. Inf. Theory, vol. 47, no. 2, pp. 599–618, Feb. 2001.',
-  mct: 'T. Richardson and R. Urbanke, Modern Coding Theory. Cambridge, U.K.: Cambridge Univ. Press, 2008.',
-  skimage: 'S. van der Walt et al., "scikit-image: Image processing in Python," PeerJ, vol. 2, Art. no. e453, Jun. 2014, doi: 10.7717/peerj.453.',
-  erdelj: 'M. Erdelj, E. Natalizio, K. R. Chowdhury, and I. F. Akyildiz, "Help from the sky: Leveraging UAVs for disaster management," IEEE Pervasive Comput., vol. 16, no. 1, pp. 24–32, Jan.–Mar. 2017.',
-  zeng: 'Y. Zeng, R. Zhang, and T. J. Lim, "Wireless communications with unmanned aerial vehicles: Opportunities and challenges," IEEE Commun. Mag., vol. 54, no. 5, pp. 36–42, May 2016.',
-  gupta: 'L. Gupta, R. Jain, and G. Vaszkun, "Survey of important issues in UAV communication networks," IEEE Commun. Surveys Tuts., vol. 18, no. 2, pp. 1123–1152, 2nd Quart. 2016.',
-  kyrkou: 'C. Kyrkou and T. Theocharides, "Deep-learning-based aerial image classification for emergency response applications using unmanned aerial vehicles," in Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. Workshops (CVPRW), Long Beach, CA, USA, 2019, pp. 517–525.',
+  wang: 'Z. Wang, A. C. Bovik, H. R. Sheikh, and E. P. Simoncelli, "Image quality assessment: From error visibility to structural similarity," *IEEE Trans. Image Process.*, vol. 13, no. 4, pp. 600–612, Apr. 2004.',
+  hore: 'A. Horé and D. Ziou, "Image quality metrics: PSNR vs. SSIM," in *Proc. 20th Int. Conf. Pattern Recognit. (ICPR)*, Istanbul, Turkey, 2010, pp. 2366–2369.',
+  peg: 'X.-Y. Hu, E. Eleftheriou, and D. M. Arnold, "Regular and irregular progressive edge-growth Tanner graphs," *IEEE Trans. Inf. Theory*, vol. 51, no. 1, pp. 386–398, Jan. 2005.',
+  richardson01: 'T. J. Richardson and R. L. Urbanke, "The capacity of low-density parity-check codes under message-passing decoding," *IEEE Trans. Inf. Theory*, vol. 47, no. 2, pp. 599–618, Feb. 2001.',
+  mct: 'T. Richardson and R. Urbanke, *Modern Coding Theory*. Cambridge, U.K.: Cambridge Univ. Press, 2008.',
+  skimage: 'S. van der Walt et al., "scikit-image: Image processing in Python," *PeerJ*, vol. 2, Art. no. e453, Jun. 2014, doi: 10.7717/peerj.453.',
+  erdelj: 'M. Erdelj, E. Natalizio, K. R. Chowdhury, and I. F. Akyildiz, "Help from the sky: Leveraging UAVs for disaster management," *IEEE Pervasive Comput.*, vol. 16, no. 1, pp. 24–32, Jan.–Mar. 2017.',
+  zeng: 'Y. Zeng, R. Zhang, and T. J. Lim, "Wireless communications with unmanned aerial vehicles: Opportunities and challenges," *IEEE Commun. Mag.*, vol. 54, no. 5, pp. 36–42, May 2016.',
+  gupta: 'L. Gupta, R. Jain, and G. Vaszkun, "Survey of important issues in UAV communication networks," *IEEE Commun. Surveys Tuts.*, vol. 18, no. 2, pp. 1123–1152, 2nd Quart. 2016.',
+  kyrkou: 'C. Kyrkou and T. Theocharides, "Deep-learning-based aerial image classification for emergency response applications using unmanned aerial vehicles," in *Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. Workshops (CVPRW)*, Long Beach, CA, USA, 2019, pp. 517–525.',
   floodimg: 'U.S. Department of Agriculture, "Flooded Baton Rouge 20160815-OC-DOD-0009," Wikimedia Commons, Aug. 2016. Licensed under CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); cropped, resized and converted to grayscale for this study. Accessed: Dec. 16, 2026. [Online]. Available: https://commons.wikimedia.org/wiki/File:Flooded_Baton_Rouge_20160815-OC-DOD-0009.jpg',
   usgsimg: 'C. E. Meyer, U.S. Geological Survey, "Aerial view of collapsed buildings," Loma Prieta earthquake, Marina District, CA, USA, Oct. 1989, public domain. Accessed: Dec. 16, 2026. [Online]. Available: https://www.usgs.gov/media/images/aerial-view-collapsed-buildings',
   fireimg: 'USDA Forest Service, Region 6 State and Private Forestry, Forest Health Protection, "Olympic National Park wildfire 2016," Wikimedia Commons, Jul. 2016, public domain. Accessed: Dec. 16, 2026. [Online]. Available: https://commons.wikimedia.org/wiki/File:Olympic_National_Park_wildfire_2016.jpg',
@@ -78,13 +78,31 @@ function fill(s) {
     .replace(/\{eq:(\w+)\}/g, (_, k) => { if (!EQS[k]) throw new Error("eq " + k); return "(" + EQS[k] + ")"; });
 }
 // **bold** and *italic* inside paragraphs
+// typography: curly quotes and apostrophes, no line break between a number and its unit
+const typo = (t) => t.replace(/"([^"]*)"/g, "\u201C$1\u201D").replace(/'/g, "\u2019")
+  .replace(/(\d) (dB|bits|%)/g, "$1\u00A0$2");
+// plain text -> runs; x^{..} superscript, x_{..} subscript (variable italic), p as a variable italic
+function plain(t, base) {
+  const out = [];
+  t.split(/([A-Za-zβερΔλ]?_\{[^}]+\}|\^\{[^}]+\}|(?<![A-Za-z0-9_./(-])p(?=\*|\s?[=≤≥<>≈∈])|p\*)/).forEach((u) => {
+    if (!u) return;
+    let m;
+    if ((m = u.match(/^([A-Za-zβερΔλ]?)_\{([^}]+)\}$/))) {
+      if (m[1]) out.push(new TextRun({ text: m[1], italics: true, ...base }));
+      out.push(new TextRun({ text: m[2], italics: true, subScript: true, ...base }));
+    } else if ((m = u.match(/^\^\{([^}]+)\}$/))) out.push(new TextRun({ text: m[1], superScript: true, ...base }));
+    else if (u === "p" || u === "p*") out.push(new TextRun({ text: u, italics: true, ...base }));
+    else out.push(new TextRun({ text: u, ...base }));
+  });
+  return out;
+}
 function runs(s, base = {}) {
   const out = [];
-  s.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/).forEach((t) => {
+  typo(s).split(/(\*\*[^*]+\*\*|\*[^*]+\*)/).forEach((t) => {
     if (!t) return;
-    if (t.startsWith("**")) out.push(new TextRun({ text: t.slice(2, -2), bold: true, ...base }));
+    if (t.startsWith("**")) out.push(...plain(t.slice(2, -2), { bold: true, ...base }));
     else if (t.startsWith("*")) out.push(new TextRun({ text: t.slice(1, -1), italics: true, ...base }));
-    else out.push(new TextRun({ text: t, ...base }));
+    else out.push(...plain(t, base));
   });
   return out;
 }
@@ -139,14 +157,14 @@ function TABLE(key, caption, head, rows, widths) {
       margins: { top: 30, bottom: 30, left: 70, right: 70 },
       borders: { top: isHead ? thin : none, bottom: isHead || last ? thin : none, left: none, right: none },
       shading: isHead ? { type: ShadingType.CLEAR, fill: "F2F2F2", color: "auto" } : undefined,
-      children: [new Paragraph({ alignment: i === 0 ? AlignmentType.LEFT : AlignmentType.CENTER,
+      children: [new Paragraph({ alignment: i === 0 ? AlignmentType.LEFT : AlignmentType.CENTER, keepNext: !last,
         children: runs(String(t), { size: 18, bold: isHead || undefined }) })],
     });
     return [
       new Paragraph({ alignment: AlignmentType.CENTER, keepNext: true, spacing: { before: 160, after: 30 },
         children: [new TextRun({ text: `TABLE ${roman(TABS[key])}`, font: FONT, size: 18 })] }),
       new Paragraph({ alignment: AlignmentType.CENTER, keepNext: true, spacing: { after: 60 },
-        children: runs(fill(caption).toUpperCase(), { size: 16 }) }),
+        children: runs(fill(caption).toUpperCase().replace(/Ρ = N\/K/g, "ρ = n/k").replace(/\bP = /g, "p = ").replace(/ IN DB/g, " IN dB"), { size: 16 }) }),
       new Table({ width: { size: total, type: WidthType.DXA }, columnWidths: widths, alignment: AlignmentType.CENTER,
         rows: [new TableRow({ tableHeader: true, cantSplit: true, children: head.map((t, i) => cell(t, i, true, false)) }),
           ...rows.map((row, j) => new TableRow({ cantSplit: true, children: row.map((t, i) => cell(t, i, false, j === rows.length - 1)) }))] }),
@@ -180,7 +198,7 @@ add(() => P("The question is practical. A drone that surveys a flood, an earthqu
 add(() => P("We answer this question for a binary symmetric channel (BSC). Every coded scheme is limited to exactly the Hamming budget of 917,504 transmitted bits per 256 × 256 image (14 bits per pixel). Within this budget we compare equal error protection (EEP) with unequal error protection (UEP), in which each bit-plane receives a code chosen according to its effect on the pixel error. Our contributions are:"));
 add(() => bullet("**An equal-budget comparison framework.** Hamming (7,4) is compared with four LDPC codes of the same rate 4/7, from (28,16) to (896,512), so that block length is the only design variable (Section 7.1)."));
 add(() => bullet("**A bit-plane UEP allocator with a closed-form distortion model.** The expected mean squared error (MSE) is written as a weighted sum of per-plane bit error rates, and the best code for every plane is found exactly by dynamic programming. We verified the result against all 390,625 possible Hamming-family profiles (Sections 5 and 6)."));
-add(() => bullet("**An extensive, honest evaluation.** We ran 11,120 image transmissions over 13 noise levels and four images, plus 14,721 in the drone case study. The evaluation includes an ablation that separates the UEP gain from the gain of simply discarding bit-planes, and a robustness test of a non-adaptive profile (Section 7). A separate MATLAB implementation, written by a team member, reproduces the simulated PSNR of the fixed UEP scheme (Section 6)."));
+add(() => bullet("**An extensive evaluation.** We ran 11,120 image transmissions over 13 noise levels and four images, plus 14,721 in the drone case study. The evaluation includes an ablation that separates the UEP gain from the gain of simply discarding bit-planes, and a robustness test of a non-adaptive profile (Section 7). A separate MATLAB implementation, written by a team member, reproduces the simulated PSNR of the fixed UEP scheme (Section 6)."));
 add(() => bullet("**A drone case study.** Three aerial disaster images are sent with seven schemes over matched channel noise; the measured crossover between Hamming and fixed UEP agrees with the predicted p* = 0.0026 (Section 7.7)."));
 add(() => bullet("**A reproducible package and a live demonstration** in which any image is transmitted and decoded in about six seconds on a laptop."));
 add(() => P("We do not claim a new code or decoder: UEP codes date back to 1967 [[masnick]], and UEP for images has been studied with several code families. Our contribution is a transparent equal-budget study that quantifies how much image quality UEP buys for simple and for modern codes, and when it does not help."));
@@ -198,7 +216,7 @@ figAt("flow", "fig1_system_flowchart", 5.2, "Transmission chain used in all expe
 add(() => H2("3.1 Image and bit-planes"));
 add(() => P("The test image is the NASA/JPL-Caltech photograph PIA24428 of the Perseverance landing [[nasa]], converted to an 8-bit grayscale 256 × 256 image (N = 65,536 pixels, L = 524,288 bits). Three standard test images from scikit-image [[skimage]] (cameraman, moon and coins) are used to check generality. Pixel i is written in binary as"));
 eq("planes", [sub(r("x"), r("i")), r("="), sum([r("q=0")], [r("7")], [sup(r("2"), r("q")), sub(r("b"), r("q,i"))])]);
-add(() => P("where b(q,i) ∈ {0,1} is bit q of pixel i. Bit-plane q is the set of all bits b(q,i); plane 7 is the MSB plane and plane 0 the LSB plane.", { noIndent: true }));
+add(() => P("where b_{q,i} ∈ {0,1} is bit q of pixel i. Bit-plane q is the set of all bits b_{q,i}; plane 7 is the MSB plane and plane 0 the LSB plane.", { noIndent: true }));
 add(() => H2("3.2 Linear block codes"));
 add(() => P("A binary linear (n,k) code maps a k-bit message m to an n-bit codeword with a generator matrix G; every codeword satisfies the parity-check equations defined by H [[lin]]:"));
 eq("code", [r("c"), r("="), r("m"), r("G"), r(",     "), r("H"), sup(r("c"), r("T")), r("="), r("0"), r("  "), br([r("mod 2")])]);
@@ -206,9 +224,9 @@ add(() => P("The expansion of the code, ρ = n/k, is the number of transmitted b
 add(() => H2("3.3 Channel"));
 add(() => P("The BSC flips every transmitted bit independently with crossover probability p:"));
 eq("bsc", [r("r"), r("="), r("c"), r("⊕"), r("e"), r(",     "), r("P"), br([sub(r("e"), r("j")), r("="), r("1")]), r("="), r("p")]);
-add(() => P("We test 13 values, p ∈ {0.001, 0.005, 0.01, 0.02, 0.03, 0.04, 0.05, 0.06, 0.07, 0.08, 0.10, 0.12, 0.15}. Its capacity, C(p) = 1 − H₂(p), falls from 0.71 at p = 0.05 to 0.39 at p = 0.15 [[cover]]; the coded rate 4/7 ≈ 0.571 therefore exceeds capacity when p > 0.088.", { noIndent: true }));
+add(() => P("We test 13 values, p ∈ {0.001, 0.005, 0.01, 0.02, 0.03, 0.04, 0.05, 0.06, 0.07, 0.08, 0.10, 0.12, 0.15}. The capacity of the BSC, C(p) = 1 − H₂(p), falls from 0.71 at p = 0.05 to 0.39 at p = 0.15 [[cover]]; the coded rate 4/7 ≈ 0.571 therefore exceeds capacity when p > 0.088.", { noIndent: true }));
 add(() => H2("3.4 Equal bit budget"));
-add(() => P("Let c(q) be the code used for plane q. Every coded scheme must respect the Hamming (7,4) budget of 14 transmitted bits per pixel:"));
+add(() => P("Let c_{q} be the code used for plane q and ρ(c_{q}) its expansion. Every coded scheme must respect the Hamming (7,4) budget of 14 transmitted bits per pixel:"));
 eq("budget", [sum([r("q=0")], [r("7")], [r("ρ"), br([sub(r("c"), r("q"))])]), r("≤"), r("8"), r("×"), frac(r("7"), r("4")), r("="), r("14")]);
 add(() => P("A plane may also be *dropped* (ρ = 0); the receiver then replaces it with the middle of the missing range. The UEP profile itself (eight small integers) is assumed known to the receiver.", { noIndent: true }));
 add(() => H2("3.5 Quality measures"));
@@ -225,7 +243,7 @@ add(() => P("where w(e) is the weight of e and δ(e) the number of wrong message
 eq("rep", [subsup(r("P"), r("b"), r("R3")), br(r("p")), r("="), r("3"), sup(r("p"), r("2")), r("−"), r("2"), sup(r("p"), r("3"))]);
 add(() => P("Repetition is a poor code at equal rate but an excellent tool for UEP, because its very low rate can be applied to just one or two important planes.", { noIndent: true }));
 add(() => H2("4.2 LDPC codes"));
-add(() => P("Each LDPC parity-check matrix has three ones per column and nearly equal row weights. It is built column by column with a greedy progressive edge-growth rule [[peg]] that never lets two columns share more than one check (no length-4 cycles), and it is accepted only if it has full rank. Columns are then reordered so that encoding is systematic, c = [m | mA]. {tab:codes} lists all codes. The (28,16) matrix of our previous study is kept unchanged; a regular (28,16) code without 4-cycles cannot exist, because its 28 columns would need 84 distinct pairs of checks from only 66."));
+add(() => P("Each new LDPC parity-check matrix has three ones per column and nearly equal row weights. It is built column by column with a greedy progressive edge-growth rule [[peg]] that never lets two columns share more than one check (no length-4 cycles), and it is accepted only if it has full rank. Columns are then reordered so that encoding is systematic, c = [m | mA]. {tab:codes} lists all codes. The (28,16) matrix of our previous study is kept unchanged; a regular (28,16) code without 4-cycles cannot exist, because its 28 columns would need 84 distinct pairs of checks from only 66."));
 tabAt("codes", "Channel codes used in the experiments (ρ = n/k transmitted bits per information bit)",
   ["Code", "ρ", "Use", "Construction"],
   [["Uncoded", "1", "baseline, UEP", "—"],
@@ -240,28 +258,28 @@ add(() => H2("4.3 Belief-propagation decoding"));
 add(() => P("LDPC codes are decoded with the sum-product algorithm in the log domain [[mct]]. The decoder starts from the channel log-likelihood ratio of each received bit,"));
 eq("llr", [sub(r("ℓ"), r("j")), r("="), br([r("1"), r("−"), r("2"), sub(r("r"), r("j"))]), fn("ln", [frac(r("1−p"), r("p"))])]);
 add(() => P("and repeatedly exchanges messages between variable nodes v and check nodes c. A check node sends to each neighbour", { noIndent: true }));
-eq("check", [sub(r("u"), r("c→v")), r("="), r("2"), sup(r("tanh"), r("−1")), br([sub(r("∏"), r("v′∈N(c)∖v")), fn("tanh", frac(sub(r("q"), r("v′→c")), r("2")))])]);
-add(() => P("where q is the variable-to-check message: the channel value plus all other incoming check messages. Decoding stops when every parity check is satisfied or after 50 iterations; a block that never converges keeps its last hard decision and its errors are counted.", { noIndent: true }));
+eq("check", [sub(r("u"), r("c→v")), r("="), r("2"), sup(r("tanh"), r("−1")), br([sub(r("∏"), r("v′∈N(c)∖v")), fn("tanh", frac(sub(r("λ"), r("v′→c")), r("2")))])]);
+add(() => P("where λ_{v′→c} is the variable-to-check message: the channel value plus all other incoming check messages. Decoding stops when every parity check is satisfied or after 50 iterations; a block that never converges keeps its last hard decision and its errors are counted.", { noIndent: true }));
 
 // ---------------- V. UEP allocation
 add(() => H1("5. Proposed Importance-Aware UEP Allocation"));
 add(() => H2("5.1 Distortion model"));
-add(() => P("If bit q of pixel i is wrong (ε(q,i) = 1), the pixel changes by ±2^q, with the sign s(q,i) = 1 − 2b(q,i). The pixel error is therefore"));
+add(() => P("If bit q of pixel i is wrong (ε_{q,i} = 1), the pixel changes by ±2^{q}, with the sign s_{q,i} = 1 − 2b_{q,i}. The pixel error is therefore"));
 eq("delta", [sub(r("Δ"), r("i")), r("="), sum([r("q=0")], [r("7")], [sup(r("2"), r("q")), sub(r("s"), r("q,i")), sub(r("ε"), r("q,i"))])]);
-add(() => P("With independent planes whose decoded bit error rates are β(q), the expected MSE is", { noIndent: true }));
+add(() => P("With independent planes whose decoded bit error rates are β_{q}, the expected MSE is", { noIndent: true }));
 eq("mse", [r("E"), r("["), r("MSE"), r("]"), r("="), sum([r("q")], null, [sup(r("4"), r("q")), sub(r("β"), r("q")), br([r("1−"), sub(r("β"), r("q"))])]), r("+"), frac(r("1"), r("N")), sum([r("i")], null, [sup(br([sum([r("q")], null, [sup(r("2"), r("q")), sub(r("s"), r("q,i")), sub(r("β"), r("q"))])]), r("2"))])]);
-add(() => P("The first term dominates when the β(q) are small, which gives the simple design rule: **an error in plane q costs 4 to the power q**. One MSB error costs as much as 16,384 LSB errors, while BER counts both equally. Equation {eq:mse} is also used to predict PSNR before any simulation (Section 7.6).", { noIndent: true }));
+add(() => P("The first term dominates when the β_{q} are small, which gives the simple design rule: **an error in plane q costs 4^{q}**. One MSB error costs as much as 16,384 LSB errors, while BER counts both equally. Equation {eq:mse} is also used to predict PSNR before any simulation (Section 7.6).", { noIndent: true }));
 add(() => H2("5.2 Optimal allocation"));
 add(() => P("Given a menu of codes and their bit error rates β(c,p), the allocator solves"));
 eq("opt", [sub(r("min"), [sub(r("c"), r("0")), r(",…,"), sub(r("c"), r("7"))]), r("  "), sum([r("q=0")], [r("7")], [sup(r("4"), r("q")), r("β"), br([sub(r("c"), r("q")), r(","), r("p")])]), r("     subject to  "), r(`(${EQS.budget})`)]);
-add(() => P("Two menus are used: a *Hamming family* {drop, uncoded, Hamming, repetition-3, repetition-5}, whose β values come from {eq:ham}, {eq:rep} and their analogues, and an *LDPC family* {drop, uncoded, five LDPC codes with k = 512}, whose β values were measured once with 2.1 million bits per point and random seeds that are separate from the experiments. The problem is solved exactly by dynamic programming over the budget used so far, counted in quarter bits:", { noIndent: true }));
+add(() => P("Two menus are used: a *Hamming family* {drop, uncoded, Hamming, repetition-3, repetition-5}, whose β values come from {eq:ham}, {eq:rep} and their analogues (a dropped plane counts as β = 0.5), and an *LDPC family* {drop, uncoded, five LDPC codes with k = 512}, whose β values were measured once with 2.1 million bits per point and random seeds that are separate from the experiments. The problem is solved exactly by dynamic programming over the budget used so far, counted in quarter bits:", { noIndent: true }));
 add(() => step("Start with an empty profile that has used 0 of the 56 quarter-bits (14 bits) per pixel."));
-add(() => step("For plane q = 7 down to 0, extend every stored partial profile with every code of the menu, adding 4^q·β(c,p) to its cost and 4ρ(c) to its budget; discard extensions that exceed 56."));
+add(() => step("For plane q = 7 down to 0, extend every stored partial profile with every code of the menu, adding 4^{q}·β(c,p) to its cost and 4ρ(c) to its budget; discard extensions that exceed 56."));
 add(() => step("For each budget value keep only the cheapest partial profile."));
 add(() => step("After plane 0, return the cheapest complete profile."));
-add(() => P("The search keeps at most 57 states per plane and takes milliseconds; for the Hamming family its answer equals a brute-force search over all 5^8 = 390,625 profiles. An *adaptive* profile is recomputed for each p. A *fixed* profile is designed once at p = 0.05 and then used at every p, which shows what happens when the channel estimate is wrong."));
+add(() => P("The search keeps at most 57 states per plane and takes milliseconds; for the Hamming family its answer equals a brute-force search over all 5^{8} = 390,625 profiles. An *adaptive* profile is recomputed for each p. A *fixed* profile is designed once at p = 0.05 and then used at every p, which shows what happens when the channel estimate is wrong."));
 add(() => H2("5.3 Worked example"));
-add(() => P("Consider pixel 173 = 10101101₂ at the same budget of 14 bits. EEP sends the two nibbles as Hamming codewords 1010101 and 1101100. A simple UEP alternative repeats the three most significant bits three times and sends the other five bits uncoded: 111 000 111 01101. Suppose the channel flips transmitted bits 1 and 4. In the EEP word the two errors give syndrome 001, so the decoder flips a parity bit and outputs message 0011: the pixel becomes 61, an error of 112. In the UEP word each error falls in a different repetition group and both are outvoted, so the pixel is received exactly. The same two channel errors thus cost a squared error of 12,544 with EEP and 0 with UEP. The opposite also happens, as an error in the five uncoded bits is never corrected, which is why the allocation must depend on p."));
+add(() => P("Consider pixel 173 = 10101101₂ at the same budget of 14 bits. EEP sends the two nibbles as Hamming codewords 1010101 and 1101100. A simple UEP alternative repeats the three most significant bits three times and sends the other five bits uncoded: 111 000 111 01101. Suppose the channel flips the first and the fourth transmitted bit. In the first EEP codeword the two errors give syndrome 001, so the decoder flips a parity bit and outputs message 0011: the pixel becomes 61, an error of 112. In the UEP word each error falls in a different repetition group and both are outvoted, so the pixel is received exactly. The same two channel errors thus cost a squared error of 12,544 with EEP and 0 with UEP. The opposite also happens, as an error in the five uncoded bits is never corrected, which is why the allocation must depend on p."));
 
 // ---------------- VI. Methodology
 add(() => H1("6. Experimental Methodology"));
@@ -276,7 +294,7 @@ tabAt("exps", "Experiments (all coded schemes send at most 917,504 bits per imag
    ["E6 Drone case study", "Does it help on aerial disaster images?", "Seven schemes, matched noise", "3 images × 8 p / 100"]],
   [1750, 2950, 2900, 1760]);
 add(() => P("Before the experiments, an automatic test suite confirmed that the image survives the bit-plane round trip, that Hamming corrects all 112 single errors, that every LDPC codeword satisfies Hcᵀ = 0 and has no 4-cycles, that simulated Hamming and repetition error rates match {eq:ham} and {eq:rep} within 5%, that the allocator matches brute force, and that UEP never exceeds the budget. In total 11,120 image transmissions were simulated for E1–E5 (about 51 minutes on an 8-core laptop) and 14,721 for E6 (about 29 minutes). Bootstrap 95% confidence intervals of PSNR (2,000 resamples) are given in the accompanying summary file; at 100 trials they are narrower than ±0.1 dB except where a few rare block errors dominate the MSE."));
-add(() => P("*Independent MATLAB implementation.* To check the simulator against code that does not share any of its functions, a team member implemented the fixed UEP scheme of Section 7.7 (repetition-3 on the three MSB planes, five planes uncoded, 14 bits per pixel) and uncoded transmission separately in MATLAB. The script prepares the Mars image with MATLAB's own functions (rgb2gray, imresize), draws the channel errors with MATLAB's generator (seed 1, one run per p), decodes by majority vote and computes BER, MSE and PSNR; it also evaluates the first term of {eq:mse}. {tab:matlab} compares its single runs with 100 Python trials of the same scheme and with the exact value of {eq:mse}. Every MATLAB run lies inside the range of the 100 Python single runs, and the PSNR averaged over Python trials matches the theory within 0.05 dB. The MATLAB BER at p = 0.05 is 3.43 × 10⁻², against 3.40 × 10⁻² from (3q + 5p)/8 with q = 3p² − 2p³. The largest difference from the Python mean, 0.45 dB at p = 0.01, is the normal spread of a single run: at this p the MSE is dominated by only about 60 MSB errors per image."));
+add(() => P("*Independent MATLAB implementation.* To check the simulator against code that does not share any of its functions, a team member implemented the fixed UEP scheme of Section 7.7 (repetition-3 on the three MSB planes, five planes uncoded, 14 bits per pixel) and uncoded transmission separately in MATLAB. The script prepares the Mars image with MATLAB's own functions (rgb2gray, imresize), draws the channel errors with MATLAB's generator (seed 1, one run per p), decodes by majority vote and computes BER, MSE and PSNR; it also evaluates the theoretical MSE Σ 4^{q}β_{q}, the leading part of {eq:mse}. {tab:matlab} compares its single runs with 100 Python trials of the same scheme and with the exact value of {eq:mse}. Every MATLAB run lies inside the range of the 100 Python single runs, and the PSNR averaged over Python trials matches the theory within 0.05 dB. The MATLAB BER at p = 0.05 is 3.43 × 10⁻², against 3.40 × 10⁻² from (3P_{b}^{R3} + 5p)/8, with P_{b}^{R3} from {eq:rep}. The largest difference from the Python mean, 0.45 dB at p = 0.01, is the normal spread of a single run: at this p the MSE is dominated by only about 60 MSB errors per image."));
 tabAt("matlab", "Independent MATLAB implementation versus Python simulation and theory, PSNR in dB (Mars image)",
   ["Scheme", "p", "MATLAB (1 run)", "Python (mean of 100)", "Python single runs", "Theory, Eq. (11)"],
   [["Fixed UEP", "0.01", "38.70", "38.25", "37.04 – 39.34", "38.21"],
@@ -290,7 +308,7 @@ tabAt("matlab", "Independent MATLAB implementation versus Python simulation and 
 // ---------------- VII. Results
 add(() => H1("7. Results and Discussion"));
 add(() => H2("7.1 Equal rate: block length decides (E1)"));
-add(() => P("{fig:blk} and {tab:blk} compare Hamming with LDPC codes of the same rate 4/7. The simulated Hamming BER agrees with the exact value of {eq:ham} to within 0.5% for p ≥ 0.01, which validates the channel and decoder. The short (28,16) LDPC code is only slightly better than Hamming and slightly worse above p = 0.05, as in our previous study. Longer codes behave very differently: at p = 0.02 the (896,512) code reduces the BER from 3.4 × 10⁻³ to 1.7 × 10⁻⁷, more than four orders of magnitude, for the same number of transmitted bits."));
+add(() => P("{fig:blk} and {tab:blk} compare Hamming with LDPC codes of the same rate 4/7. The simulated Hamming BER agrees with the exact value of {eq:ham} to within 0.5% for p ≥ 0.01, which validates the channel and decoder. The short (28,16) LDPC code is only slightly better than Hamming and slightly worse from p = 0.05 on, as in our previous study. Longer codes behave very differently: at p = 0.02 the (896,512) code reduces the BER from 3.4 × 10⁻³ to 1.7 × 10⁻⁷, more than four orders of magnitude, for the same number of transmitted bits."));
 figAt("blk", "fig2_equal_rate_block_length", 5.0, "Decoded payload BER of Hamming (7,4) and four LDPC codes, all of rate 4/7 and 917,504 transmitted bits per image. Points with zero observed errors are not drawn.");
 add(() => P("Above p ≈ 0.06 the curves reverse and the long codes become the worst. This is the waterfall predicted by density evolution [[richardson01]]: below its threshold a long LDPC code removes almost all errors, but above it the decoder fails on whole blocks and even adds errors. The equal-protection design has no way to degrade gracefully, which motivates UEP."));
 tabAt("blk", "Decoded payload BER at equal rate 4/7 (Mars image)",
@@ -303,7 +321,7 @@ tabAt("blk", "Decoded payload BER at equal rate 4/7 (Mars image)",
    ["LDPC (896,512)", "1.1e-7", "1.7e-7", "9.37e-6", "2.95e-3", "6.86e-2"]],
   [2360, 1400, 1400, 1400, 1400, 1400]);
 add(() => H2("7.2 UEP versus equal protection (E2)"));
-add(() => P("{fig:main} and {tab:main} show the main result. With the same budget, UEP improves PSNR at every noise level for both code families. For the Hamming family the gain grows from 1.6 dB at p = 0.001 to 8.1 dB at p = 0.05 and 7.7 dB at p = 0.10. For the LDPC family the gain is small while the channel is below the waterfall, where equal protection is already nearly error-free, but very large beyond it: 19.0 dB at p = 0.05 (49.1 versus 30.1 dB) and 22.9 dB at p = 0.10. At p = 0.10 equal-protection LDPC is no better than sending the image uncoded, while UEP-LDPC still reaches SSIM 0.92."));
+add(() => P("{fig:main} and {tab:main} show the main result. With the same budget, UEP improves PSNR at every noise level for the Hamming family and from p = 0.03 on for the LDPC family. For the Hamming family the gain grows from 1.6 dB at p = 0.001 to 8.1 dB at p = 0.05 and 7.7 dB at p = 0.10. For the LDPC family UEP does not help below the waterfall, where equal protection is already almost error-free (at p ≤ 0.02 both exceed 65 dB, but equal protection is higher; see Section 7.8), and helps greatly beyond it: 19.0 dB at p = 0.05 (49.1 versus 30.1 dB) and 22.9 dB at p = 0.10. At p = 0.10 equal-protection LDPC is no better than sending the image uncoded, while UEP-LDPC still reaches SSIM 0.92."));
 figAt("main", "fig3_uep_vs_equal", 6.3, "PSNR (left) and SSIM (right) versus p for equal protection (dashed) and adaptive UEP (solid) with the same budget, Mars image, 100 trials per point. Open triangles mark points above 65 dB, where only a few bits were wrong.");
 tabAt("main", "PSNR in dB / SSIM, Mars image, 100 trials per point",
   ["p", "Uncoded", "Hamming EEP", "Hamming UEP", "LDPC EEP", "LDPC UEP"],
@@ -314,9 +332,9 @@ tabAt("main", "PSNR in dB / SSIM, Mars image, 100 trials per point",
    ["0.10", "14.8 / 0.18", "16.5 / 0.24", "24.2 / 0.54", "14.9 / 0.18", "37.8 / 0.92"],
    ["0.15", "13.1 / 0.13", "13.8 / 0.15", "20.0 / 0.35", "13.1 / 0.13", "24.9 / 0.60"]],
   [960, 1600, 1700, 1700, 1700, 1700]);
-add(() => P("{fig:alloc} shows how the allocator spends the budget. As p grows, protection moves towards the MSB planes and more low planes are sent uncoded or dropped. At p = 0.05 the Hamming-family profile is repetition-5 for planes 7 and 6, Hamming for plane 5, uncoded planes 4 and 3, and planes 2 to 0 dropped. The LDPC-family profile uses the rate-1/3 code for plane 7, the rate-1/2 code for planes 6 to 2, sends plane 1 uncoded and drops plane 0. The visual effect is clear in {fig:vis}: at p = 0.10 only UEP-LDPC gives a clean image."));
+add(() => P("{fig:alloc} shows how the allocator spends the budget. As p grows, protection moves towards the MSB planes and more low planes are sent uncoded or dropped. At p = 0.05 the Hamming-family profile is repetition-5 for planes 7 and 6, Hamming for plane 5, uncoded planes 4 and 3, and planes 2 to 0 dropped. The LDPC-family profile uses the rate-1/3 code for plane 7, the rate-1/2 code for planes 6 to 2, sends plane 1 uncoded and drops plane 0. At p ≤ 0.02 the LDPC-family map looks irregular (at p = 0.001 the rate-1/3 code even goes to plane 0) because all measured β values there sit at the calibration floor and the allocator has no real choice to make. The visual effect is clear in {fig:vis}: at p = 0.10 only UEP-LDPC gives a clean image."));
 figAt("alloc", "fig4_allocation_map", 6.0, "Optimal allocation for every p. Each cell gives the transmitted bits per information bit of that plane (1 = uncoded, – = dropped). Total per pixel ≤ 14.");
-figAt("vis", "fig5_visual_comparison", 6.3, "Received Mars image (trial with a fixed seed) at p = 0.05 (top) and p = 0.10 (bottom); PSNR and SSIM under each image.");
+figAt("vis", "fig5_visual_comparison", 6.3, "Received Mars image (one trial with a fixed seed) at p = 0.05 (top) and p = 0.10 (bottom); the PSNR and SSIM under each image are those of this trial, so they differ slightly from the 100-trial means of Table V.");
 add(() => H2("7.3 Ablation: where does the gain come from? (E3)"));
 add(() => P("Part of the UEP gain could come from simply dropping the least useful planes and using a stronger single code on the rest. To separate the two effects, we also ran the best profile that gives *every kept plane the same code*. {tab:abl} and {fig:abl} show that this truncated scheme captures part of the gain, but true unequal protection adds 3.6 dB (LDPC) to 4.4 dB (Hamming) on top of it at p = 0.05, and 4.3 to 4.5 dB at p = 0.08. We therefore attribute roughly one fifth of the LDPC gain and half of the Hamming gain to unequal protection itself, and the rest to adapting the rate to the channel."));
 tabAt("abl", "Ablation and robustness, PSNR in dB (Mars image)",
@@ -347,7 +365,7 @@ add(() => H2("7.6 Prediction accuracy"));
 add(() => P("For all 134 conditions below 60 dB in which {eq:mse} was evaluated, the predicted PSNR was within 0.5 dB of the simulated value in 92.5% of cases, with a median difference of 0.02 dB. The larger deviations, up to 5 dB, occur only at LDPC conditions on the steep waterfall, where the measured β of the calibration table is itself uncertain. The model is therefore accurate enough to design a profile without running image simulations."));
 add(() => H2("7.7 Case study: aerial images of disasters (E6)"));
 add(() => P("We now apply the method to the drone scenario of Section 1: a small grayscale thumbnail of a disaster area is sent to a ground station with no retransmission. We used three public aerial images with different content: a flooded parking area with many cars [[floodimg]], collapsed buildings after the 1989 Loma Prieta earthquake [[usgsimg]], and a forest-fire smoke plume [[fireimg]]. Each was center-cropped, resized to 256 × 256 pixels and converted to 8-bit grayscale. Besides the schemes of E2 we included the two methods of our earlier study: LDPC (28,16), and a fixed UEP profile that repeats the three MSB planes three times and sends the other five planes uncoded (9 + 5 = 14 bits per pixel). We used p ∈ {0, 0.001, 0.0025, 0.005, 0.01, 0.02, 0.05, 0.10} and 100 trials per nonzero p. Unlike E1–E5, all schemes of one trial read the same channel-noise sequence, so that their differences come from the coding and not from the random draw."));
-add(() => P("At p = 0 every scheme recovered every image exactly. {tab:drone} gives the results for the flood image; for p ≥ 0.005 the other two images agree with it within 0.4 dB whenever PSNR is below 50 dB, as {eq:mse} predicts. The fixed UEP profile and Hamming (7,4) are equal at p = 0.0025 (47.1 dB each). Inserting {eq:ham} and {eq:rep} into the first term of {eq:mse} gives a crossover at p* = 0.0026: below it Hamming is better because it corrects the LSB planes, above it UEP is better because it protects the MSB planes more strongly. At p = 0.05 the fixed profile gains 3.9 dB over Hamming and LDPC (28,16) and lowers the error rate of the three MSB planes from about 2 × 10⁻² to 7.3 × 10⁻³. The short LDPC code is again no better than Hamming."));
+add(() => P("At p = 0 every scheme recovered every image exactly. {tab:drone} gives the results for the flood image; for p ≥ 0.005 the other two images agree with it within 0.4 dB whenever PSNR is below 50 dB, as {eq:mse} predicts. The fixed UEP profile and Hamming (7,4) are equal at p = 0.0025 (47.1 dB each). Inserting {eq:ham} and {eq:rep} into the first term of {eq:mse} gives a crossover at p* = 0.0026: below it Hamming is better because it corrects the LSB planes, above it UEP is better because it protects the MSB planes more strongly. At p = 0.05 the fixed profile gains 3.9 dB over Hamming and 4.1 dB over LDPC (28,16) and lowers the error rate of the three MSB planes from about 2 × 10⁻² to 7.3 × 10⁻³. The short LDPC code is again no better than Hamming."));
 tabAt("drone", "Drone case study, flood image: PSNR in dB (100 trials per point) and MSB-plane bit error rate at p = 0.05",
   ["Scheme", "p = 0.0025", "p = 0.01", "p = 0.05", "p = 0.10", "MSB BER, p = 0.05"],
   [["Uncoded", "30.8", "24.8", "17.8", "14.9", "5.0e-2"],
@@ -359,14 +377,14 @@ tabAt("drone", "Drone case study, flood image: PSNR in dB (100 trials per point)
    ["UEP adaptive, LDPC menu", "59.6", "66.5", "48.6", "38.1", "2.6e-5"]],
   [3060, 1200, 1100, 1100, 1100, 1800]);
 figAt("drone", "../drone/psnr_vs_p", 6.3, "PSNR versus p for the three aerial images (flood, collapsed buildings, fire), seven schemes, 100 trials per point with matched channel noise. Hollow markers on the top edge: PSNR of 80 dB or more. The dash-dot line marks the predicted crossover p* = 0.0026 between Hamming (7,4) and the fixed UEP profile.");
-add(() => P("{fig:dgrid} shows the visual effect at p = 0.05. With equal protection the flooded area is covered with isolated white and black dots, each a wrong MSB that could be read as a car or a person; the fixed UEP profile leaves far fewer, and adaptive LDPC UEP (48.6 dB, MSB error rate 2.6 × 10⁻⁵) gives an image that cannot be told from the original. The long LDPC (896,512) code is error-free up to p = 0.01 but falls to 15.0 dB at p = 0.10, no better than uncoded transmission, while adaptive LDPC UEP keeps 38.1 dB. Because a drone's link quality changes with distance and weather, adaptive UEP is the safer design. Below p = 0.02 it is slightly worse than equal LDPC protection (66.5 versus 111.5 dB at p = 0.01, both visually perfect), for the reason discussed in Section 7.8."));
+add(() => P("{fig:dgrid} shows the visual effect at p = 0.05. With equal protection the flooded area is covered with isolated white and black dots, each a wrong MSB that could be read as a car or a person; the fixed UEP profile leaves far fewer, and adaptive LDPC UEP (48.6 dB, MSB error rate 2.6 × 10⁻⁵) gives an image that cannot be told from the original. The long LDPC (896,512) code is error-free up to p = 0.01 but falls to 15.0 dB at p = 0.10, no better than uncoded transmission, while adaptive LDPC UEP keeps 38.1 dB. Because a drone's link quality changes with distance and weather, adaptive UEP is the safer design. Below p = 0.02, however, its PSNR is lower than that of equal LDPC protection and not even monotonic in p (59.6 dB at p = 0.0025 but 66.5 dB at p = 0.01, against 111.5 dB for equal protection); both images are visually perfect, and the cause is explained in Section 7.8."));
 figAt("dgrid", "../drone/fig_drone_grid", 6.3, "Received flood image at p = 0.05 (one trial; PSNR is the mean over 100 trials). Top: the four schemes of our earlier study. Bottom: Hamming and fixed UEP compared with the long LDPC code and adaptive LDPC UEP.");
 add(() => H2("7.8 Trade-offs and limitations"));
-add(() => P("UEP is not free. Its *payload BER is higher* than that of equal protection (0.20 versus 0.019 for Hamming at p = 0.05) because dropped and uncoded low planes contain many wrong bits; this is exactly why BER is a misleading measure for images. UEP also gives up bit-exact recovery: equal-protection LDPC delivered 72 of 100 exact images at p = 0.03, UEP none. When exact data are required, for example for scientific measurements, equal protection with a long LDPC code below its threshold is the right choice. Finally, below p = 0.02 the long LDPC code needs no UEP; there the measured error rates are all near zero and the allocator's choice among them is arbitrary ({tab:main}, p = 0.01). The study is limited to a memoryless BSC, uncompressed 8-bit images, k = 512 LDPC codes and a receiver that knows p and the profile. In the drone case study the thumbnail is assumed to be sent as raw pixels; a real system would usually compress it, which changes the importance of each bit."));
+add(() => P("UEP is not free. Its *payload BER is higher* than that of equal protection (0.20 versus 0.019 for Hamming at p = 0.05) because dropped and uncoded low planes contain many wrong bits; this is exactly why BER is a misleading measure for images. UEP also gives up bit-exact recovery: equal-protection LDPC delivered 72 of 100 exact images at p = 0.03, UEP none. When exact data are required, for example for scientific measurements, equal protection with a long LDPC code below its threshold is the right choice. Finally, below p = 0.02 the long LDPC code needs no UEP; there the measured error rates are all near zero and the allocator's choice among them is arbitrary ({tab:main}, p = 0.01; {fig:alloc}). A tie-breaking rule that prefers the MSB planes would remove this effect. The study is limited to a memoryless BSC, uncompressed 8-bit images, k = 512 LDPC codes and a receiver that knows p and the profile. In the drone case study the thumbnail is assumed to be sent as raw pixels; a real system would usually compress it, which changes the importance of each bit."));
 
 // ---------------- VIII. Conclusion
 add(() => H1("8. Conclusion and Future Work"));
-add(() => P("We compared equal and unequal error protection for image transmission over a BSC with exactly the same budget of 917,504 transmitted bits per image. Three insights follow. First, at equal rate the Hamming–LDPC comparison is decided by block length: the (28,16) code is no better than Hamming, while the (896,512) code is four orders of magnitude better below its threshold and worse above it. Second, spending redundancy according to the importance weight 4 to the power q of each bit-plane raises PSNR by about 8 dB with simple Hamming and repetition codes and by up to 23 dB with LDPC codes, consistently across four images; about 4 dB of this comes from unequal protection itself and the rest from adapting the rate. Third, the closed-form distortion model predicts these gains to within 0.5 dB in more than 90% of conditions, so a profile can be designed without simulation. A case study on aerial disaster images confirmed these findings for a realistic drone link, including the predicted crossover at p = 0.0026 between Hamming and a fixed UEP profile."));
+add(() => P("We compared equal and unequal error protection for image transmission over a BSC with exactly the same budget of 917,504 transmitted bits per image. Three insights follow. First, at equal rate the Hamming–LDPC comparison is decided by block length: the (28,16) code is no better than Hamming, while the (896,512) code is four orders of magnitude better below its threshold and worse above it. Second, spending redundancy according to the importance weight 4^{q} of each bit-plane raises PSNR by about 8 dB with simple Hamming and repetition codes and by up to 23 dB with LDPC codes, consistently across four images; about 4 dB of this comes from unequal protection itself and the rest from adapting the rate. Third, the closed-form distortion model predicts these gains to within 0.5 dB in more than 90% of conditions, so a profile can be designed without simulation. A case study on aerial disaster images confirmed these findings for a realistic drone link, including the predicted crossover at p = 0.0026 between Hamming and a fixed UEP profile."));
 add(() => P("*Recommendations.* Use long LDPC codes with equal protection when the channel is known to be good or when every bit must be exact; use bit-plane UEP when the channel is poor or uncertain and visual quality matters; and judge image links by PSNR or SSIM rather than BER."));
 add(() => P("*Future work.* Natural extensions are burst-error channels with interleaving, AWGN channels with soft decisions, UEP for compressed images (JPEG, wavelet coefficients), rate-compatible LDPC codes that share one decoder across planes, and channel estimation at the receiver so that the profile adapts automatically."));
 
@@ -374,12 +392,12 @@ add(() => P("*Future work.* Natural extensions are burst-error channels with int
 add(() => H1("References"));
 add(() => order.map((k, i) => new Paragraph({
   tabStops: [{ type: TabStopType.LEFT, position: 440 }], indent: { left: 440, hanging: 440 },
-  spacing: { after: 50 }, alignment: AlignmentType.JUSTIFIED,
-  children: [new TextRun({ text: `[${i + 1}]\t${REFS[k]}`, font: FONT, size: 17 })],
+  spacing: { after: 50 }, alignment: AlignmentType.LEFT,
+  children: runs(`[${i + 1}]\t${REFS[k]}`, { font: FONT, size: 17 }),
 })));
 
 // ================================================================== front matter + build
-const abstract = "Error-correcting codes usually protect every bit equally, yet in an 8-bit image an error in the most significant bit changes a pixel 128 times more than an error in the least significant bit. We study how a fixed transmission budget should be spent when a grayscale image is sent over a binary symmetric channel (BSC). All coded schemes send exactly the 917,504 bits per 256 × 256 image required by Hamming (7,4). We first show that, at this equal rate of 4/7, LDPC codes beat Hamming only when their block is long: the (896,512) code lowers the bit error rate from 3.4 × 10⁻³ to 1.7 × 10⁻⁷ at p = 0.02 but fails beyond p ≈ 0.06. We then propose an importance-aware unequal error protection (UEP) scheme that assigns a code to each bit-plane by minimizing a closed-form distortion model with exact dynamic programming. Over 11,120 simulated transmissions, 13 noise levels and four images, UEP improves PSNR by about 8 dB with Hamming and repetition codes and by 19–23 dB with LDPC codes at p = 0.05–0.10, with no extra bits. An ablation attributes about 4 dB of this gain to unequal protection itself, and the model predicts PSNR within 0.5 dB in 92.5% of conditions. A case study with three aerial disaster images, as sent by a drone over a one-way link, confirms the results under matched channel noise, and an independent MATLAB implementation reproduces the simulated PSNR of the fixed UEP scheme.";
+const abstract = "Error-correcting codes usually protect every bit equally, yet in an 8-bit image an error in the most significant bit changes a pixel 128 times more than an error in the least significant bit. We study how a fixed transmission budget should be spent when a grayscale image is sent over a binary symmetric channel (BSC). All coded schemes send exactly the 917,504 bits per 256 × 256 image required by Hamming (7,4). We first show that, at this equal rate of 4/7, LDPC codes beat Hamming only when their block is long: the (896,512) code lowers the bit error rate of Hamming from 3.4 × 10⁻³ to 1.7 × 10⁻⁷ at p = 0.02 but fails beyond p ≈ 0.06. We then propose an importance-aware unequal error protection (UEP) scheme that assigns a code to each bit-plane by minimizing a closed-form distortion model with exact dynamic programming. Over 11,120 simulated transmissions, 13 noise levels and four images, UEP improves PSNR by about 8 dB with Hamming and repetition codes and by 19–23 dB with LDPC codes at p = 0.05–0.10, with no extra bits. An ablation attributes about 4 dB of this gain to unequal protection itself, and the model predicts PSNR within 0.5 dB in 92.5% of conditions. A case study with three aerial disaster images, as sent by a drone over a one-way link, confirms the results under matched channel noise, and an independent MATLAB implementation reproduces the simulated PSNR of the fixed UEP scheme.";
 
 (function build() {
   const children = [];
@@ -391,10 +409,10 @@ const abstract = "Error-correcting codes usually protect every bit equally, yet 
   flat(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 280 },
     children: [new TextRun({ text: "Importance-Aware Unequal Error Protection for Image Transmission over a Binary Symmetric Channel: An Equal-Budget Study of Hamming and LDPC Codes", font: FONT, size: 34 })] }));
   flat(new Paragraph({ alignment: AlignmentType.JUSTIFIED, spacing: { after: 100 },
-    children: [new TextRun({ text: "Abstract—", bold: true, italics: true, font: FONT, size: 19 }), new TextRun({ text: abstract, bold: true, font: FONT, size: 19 })] }));
+    children: [new TextRun({ text: "Abstract—", bold: true, italics: true, font: FONT, size: 19 }), ...runs(abstract, { bold: true, font: FONT, size: 19 })] }));
   flat(new Paragraph({ alignment: AlignmentType.JUSTIFIED, spacing: { after: 200 },
     children: [new TextRun({ text: "Index Terms—", bold: true, italics: true, font: FONT, size: 19 }),
-      new TextRun({ text: "Unequal error protection, LDPC codes, Hamming code, binary symmetric channel, image transmission, bit-plane coding, unmanned aerial vehicles, PSNR, SSIM.", bold: true, font: FONT, size: 19 })] }));
+      new TextRun({ text: "Binary symmetric channel, bit-plane coding, Hamming code, image transmission, LDPC codes, PSNR, SSIM, unequal error protection, unmanned aerial vehicles.", bold: true, font: FONT, size: 19 })] }));
   children.push(...bodyChildren);
 
   const doc = new Document({

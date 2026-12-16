@@ -85,11 +85,11 @@ def flowchart():
         ax.text(x + w / 2, y + 4.5, text, ha="center", va="center", fontsize=7.6)
     arrow = lambda a, b: ax.annotate("", b, a, arrowprops=dict(arrowstyle="-|>", color=INK, lw=1))
     for x, t in ((1, "Image\n256×256×8"), (22, "Split into\n8 bit-planes"),
-                 (43, "Encode plane q\nwith code c(q)"), (64, "BSC\nflip prob. p"), (84, "Decode\neach plane")):
+                 (43, "Encode plane $q$\nwith code $c_q$"), (64, "BSC\nflip prob. p"), (84, "Decode\neach plane")):
         box(x, 16, 15, t)
     for x in (16.5, 37.5, 58.5, 79.2):
         arrow((x, 20.5), (x + 5, 20.5))
-    box(28, 31, 45, "UEP allocator: min Σ 4^q·BER(c(q), p)\nsubject to 14 transmitted bits per pixel", "#e3eefb")
+    box(28, 31, 45, "UEP allocator: minimize $\\sum_q 4^q\\,\\beta(c_q, p)$\nsubject to 14 transmitted bits per pixel", "#e3eefb")
     arrow((50.5, 30.4), (50.5, 25.8))
     box(84, 1, 15, "Rebuild\nimage")
     box(57, 1, 20, "PSNR, SSIM, BER,\nexact recovery")
