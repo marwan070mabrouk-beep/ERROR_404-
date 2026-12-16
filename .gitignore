@@ -1,3 +1,5 @@
-.venv/
-outputs/
 __pycache__/
+*.pyc
+results/quick.csv
+results/run.log
+.venv/
