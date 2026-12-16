@@ -74,8 +74,8 @@ The flood image is CC BY 2.0 (U.S. Department of Agriculture, Wikimedia Commons)
 ## Independent MATLAB check
 `matlab/UEP_Simulation.m` was written separately in MATLAB by a team member. It sends the Mars image
 with fixed UEP (repetition-3 on the three MSB planes, five planes uncoded) and uncoded, one run per p
-(seed 1), and compares with the theory. Its outputs are in `matlab/results/` (they come from an earlier
-run of the script, so a few file names differ from the current version; re-running it regenerates them).
+(seed 1), and compares with the theory. Its outputs are in `matlab/results/`
+(put `PIA24428.png` in the MATLAB current folder to re-run it).
 `python matlab/compare_with_python.py` repeats the same scheme with 100 Python trials:
 
 | Scheme | p | MATLAB (1 run) | Python (mean of 100) | Python single runs | Theory |
