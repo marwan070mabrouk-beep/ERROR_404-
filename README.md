@@ -24,7 +24,8 @@ Figures and the summary table can be rebuilt from the stored results in seconds:
 | `experiments.py` | Full experiment, all cores (`--quick` for a short pass) |
 | `figures.py` | Figures and `results/summary.csv` |
 | `drone_experiments.py`, `drone_figures.py` | Drone / disaster case study (E6), results in `results/drone/` |
-| `paper/` | The paper (Word) |
+| `matlab/` | Independent MATLAB implementation of fixed UEP and uncoded transmission, its results, and `compare_with_python.py` |
+| `paper/` | The paper (Word) and `make_paper.js`, which rebuilds it from the results (`node paper/make_paper.js . out.docx`, needs the npm package `docx`) |
 | `results/` | `trials.csv` (every trial), `summary.csv`, `ldpc_calibration.json`, `figures/` |
 
 ## Assumptions
@@ -69,3 +70,21 @@ Flood image, PSNR in dB (full tables in `results/drone/`, summary in `results/dr
 
 Hamming and the fixed UEP profile cross at p = 0.0025, as predicted (p* = 0.0026).
 The flood image is CC BY 2.0 (U.S. Department of Agriculture, Wikimedia Commons); credit it when reusing.
+
+## Independent MATLAB check
+`matlab/UEP_Simulation.m` was written separately in MATLAB by a team member. It sends the Mars image
+with fixed UEP (repetition-3 on the three MSB planes, five planes uncoded) and uncoded, one run per p
+(seed 1), and compares with the theory. Its outputs are in `matlab/results/` (they come from an earlier
+run of the script, so a few file names differ from the current version; re-running it regenerates them).
+`python matlab/compare_with_python.py` repeats the same scheme with 100 Python trials:
+
+| Scheme | p | MATLAB (1 run) | Python (mean of 100) | Python single runs | Theory |
+|---|---|---|---|---|---|
+| Fixed UEP | 0.01 | 38.70 | 38.25 | 37.04 - 39.34 | 38.21 |
+| Fixed UEP | 0.05 | 25.81 | 25.78 | 25.39 - 26.12 | 25.76 |
+| Fixed UEP | 0.10 | 20.23 | 20.13 | 19.94 - 20.30 | 20.13 |
+| Uncoded | 0.01 | 24.65 | 24.75 | 24.50 - 25.09 | 24.75 |
+| Uncoded | 0.05 | 17.72 | 17.81 | 17.66 - 17.97 | 17.79 |
+| Uncoded | 0.10 | 14.88 | 14.83 | 14.74 - 14.93 | 14.83 |
+
+PSNR in dB. Every MATLAB run lies inside the range of the Python single runs.
