@@ -27,7 +27,7 @@ Figures and the summary table can be rebuilt from the stored results in seconds:
 | `channels.py`, `fading_experiments.py`, `fading_figures.py` | Burst errors: Gilbert–Elliott fading channel and image-wide interleaver (E7), results in `results/fading/` |
 | `matlab/` | Independent MATLAB implementation of fixed UEP and uncoded transmission, its results, and `compare_with_python.py` |
 | `explainer/` | `UEP_paper_explained.pdf` (English) and `UEP_paper_explained_AR.pdf` (Arabic): the whole paper explained from scratch for the team, with likely examiner questions |
-| `paper/` | `Discussion_and_Future_Work.docx` (how p is known, BSC vs a real link, JPEG, colour; built by `make_discussion.js`), `Changes_Report_for_Team_AR.docx` (corrections and E7 additions to the team version, applied by `revise_team_version.py`), and the paper (Word) and `make_paper.js`, which rebuilds it from the results (`node paper/make_paper.js . out.docx` then `python paper/finish_docx.py out.docx`; needs the npm package `docx`) |
+| `paper/` | `ERROR404_Finalpaper_revised.docx` / `.pdf`: the final paper (team version with the corrections and E7); `Discussion_and_Future_Work.docx` (how p is known, BSC vs a real link, JPEG, colour; built by `make_discussion.js`), `Changes_Report_for_Team_AR.docx` (corrections and E7 additions to the team version, applied by `revise_team_version.py`), and the paper (Word) and `make_paper.js`, which rebuilds it from the results (`node paper/make_paper.js . out.docx` then `python paper/finish_docx.py out.docx`; needs the npm package `docx`) |
 | `results/` | `trials.csv` (every trial), `summary.csv`, `ldpc_calibration.json`, `figures/` |
 
 ## Assumptions
