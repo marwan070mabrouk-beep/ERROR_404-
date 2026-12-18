@@ -24,9 +24,10 @@ Figures and the summary table can be rebuilt from the stored results in seconds:
 | `experiments.py` | Full experiment, all cores (`--quick` for a short pass) |
 | `figures.py` | Figures and `results/summary.csv` |
 | `drone_experiments.py`, `drone_figures.py` | Drone / disaster case study (E6), results in `results/drone/` |
+| `channels.py`, `fading_experiments.py`, `fading_figures.py` | Burst errors: Gilbert–Elliott fading channel and image-wide interleaver (E7), results in `results/fading/` |
 | `matlab/` | Independent MATLAB implementation of fixed UEP and uncoded transmission, its results, and `compare_with_python.py` |
-| `explainer/` | `UEP_paper_explained.pdf`: the whole paper explained from scratch for the team, with likely examiner questions |
-| `paper/` | The paper (Word) and `make_paper.js`, which rebuilds it from the results (`node paper/make_paper.js . out.docx` then `python paper/finish_docx.py out.docx`; needs the npm package `docx`) |
+| `explainer/` | `UEP_paper_explained.pdf` (English) and `UEP_paper_explained_AR.pdf` (Arabic): the whole paper explained from scratch for the team, with likely examiner questions |
+| `paper/` | `Discussion_and_Future_Work.docx` (how p is known, BSC vs a real link, JPEG, colour; built by `make_discussion.js`), `Changes_Report_for_Team_AR.docx` (corrections and E7 additions to the team version, applied by `revise_team_version.py`), and the paper (Word) and `make_paper.js`, which rebuilds it from the results (`node paper/make_paper.js . out.docx` then `python paper/finish_docx.py out.docx`; needs the npm package `docx`) |
 | `results/` | `trials.csv` (every trial), `summary.csv`, `ldpc_calibration.json`, `figures/` |
 
 ## Assumptions
@@ -71,6 +72,26 @@ Flood image, PSNR in dB (full tables in `results/drone/`, summary in `results/dr
 
 Hamming and the fixed UEP profile cross at p = 0.0025, as predicted (p* = 0.0026).
 The flood image is CC BY 2.0 (U.S. Department of Agriculture, Wikimedia Commons); credit it when reusing.
+
+## Burst errors and fading (E7)
+A real drone link fades, so errors come in bursts. E7 replaces the BSC with a Gilbert–Elliott channel
+at the same average p (fades flip half of the bits, the good state has 0.1 p, mean fade 100 bits) and
+compares no interleaver with an image-wide pseudo-random interleaver. Flood image, five schemes,
+p in {0.005, 0.01, 0.02, 0.05, 0.10}, and at p = 0.05 mean fades of 10, 100, 1000 and 10,000 bits; 30 trials per point.
+
+```
+python fading_experiments.py     # about 11 min, writes results/fading/trials.csv
+python fading_figures.py         # summary.csv, fig_fading_psnr.png, fig_fading_burst.png, fig_fading_grid.png
+```
+
+PSNR in dB at p = 0.05 (BSC / fading without interleaver / fading with interleaver):
+
+| Hamming (7,4) | UEP adaptive, Hamming | LDPC (896,512) | UEP adaptive, LDPC |
+|---|---|---|---|
+| 21.9 / 18.2 / 22.0 | 30.0 / 18.4 / 30.2 | 29.6 / 19.2 / 30.4 | 49.3 / 23.0 / 49.2 |
+
+Without an interleaver every scheme falls close to uncoded transmission (17.8 dB). With it, the BSC results
+return within 0.8 dB and the UEP gains remain. Very long fades (10,000 bits) still lower UEP with LDPC to 35.3 dB.
 
 ## Independent MATLAB check
 `matlab/UEP_Simulation.m` was written separately in MATLAB by a team member. It sends the Mars image

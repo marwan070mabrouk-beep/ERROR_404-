@@ -52,3 +52,23 @@ assert all(r[2] <= 917504 for r in runs)
 mse = np.mean([np.mean((image.astype(float) - r[0])**2) for r in runs])
 assert abs(mse / predicted_mse(image, o, hamming_ber(0.05)) - 1) < 0.05
 print("PASS  UEP stays within 917,504 bits and its MSE matches the prediction")
+
+from channels import GilbertElliott, interleave_errors
+for p in (0.01, 0.05, 0.1):
+    ge = GilbertElliott(p, burst=100)
+    e, bad = ge.errors(4_000_000, rng)
+    starts = np.flatnonzero(np.diff(bad.astype(int)) == 1)
+    ends = np.flatnonzero(np.diff(bad.astype(int)) == -1)
+    runs = (ends[ends > starts[0]][:len(starts) - 1] - starts[:len(starts) - 1]).mean()
+    assert abs(e.mean() / p - 1) < 0.05 and abs(runs / 100 - 1) < 0.1
+print("PASS  Gilbert-Elliott: average error rate equals p, mean fade length 100 bits")
+
+from fading_experiments import transmit_with
+e = rng.random(917504) < 0.05
+il = interleave_errors(e)
+assert il.sum() == e.sum() and (il != e).any()
+for o in ([Hamming74()] * 8, allocate(HAMMING_MENU, hamming_ber(0.05))):
+    out, _, sent = transmit_with(image, o, 0.05, np.zeros(917504, bool))
+    ref, _, sent_ref = transmit(image, o, 0.0, rng)
+    assert (out == ref).all() and sent == sent_ref <= 917504
+print("PASS  interleaver keeps the number of errors; error-free stream matches the BSC transmitter")

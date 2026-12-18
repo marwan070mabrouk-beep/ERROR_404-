@@ -5,3 +5,5 @@ results/run.log
 .venv/
 results/drone/quick.csv
 results/drone/run_log.txt
+results/fading/quick.csv
+results/fading/run_log.txt
