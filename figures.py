@@ -19,10 +19,10 @@ plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.righ
                      "axes.axisbelow": True, "savefig.dpi": 300, "savefig.bbox": "tight",
                      "legend.frameon": False, "legend.handlelength": 3.4, "lines.linewidth": 1.8, "lines.markersize": 5})
 STYLE = {"Uncoded": (GRAY, ":", "o", "Uncoded"),
-         "Hamming": (ORANGE, "--", "s", "Hamming, equal"),
-         "UEP Hamming": (ORANGE, "-", "s", "Hamming, UEP"),
-         "LDPC(896,512)": (BLUE, "--", "D", "LDPC (896,512), equal"),
-         "UEP LDPC": (BLUE, "-", "D", "LDPC, UEP")}
+         "Hamming": (ORANGE, "--", "s", "Hamming (7,4)"),
+         "UEP Hamming": (ORANGE, "-", "s", "Adaptive DP-UEP (Hamming menu)"),
+         "LDPC(896,512)": (BLUE, "--", "D", "LDPC (896,512)"),
+         "UEP LDPC": (BLUE, "-", "D", "Adaptive DP-UEP (LDPC menu)")}
 
 groups = defaultdict(list)
 for r in csv.DictReader(open(ROOT / "results" / "trials.csv")):
@@ -43,6 +43,7 @@ def plot_psnr(ax, y, ls, c, label, mk=None):
     top = y > 65
     ax.plot(P_GRID, np.minimum(y, 66), ls, marker=mk, color=c, label=label)
     ax.plot(np.array(P_GRID)[top], np.full(top.sum(), 66), ls="", marker="^", mfc="white", mec=c, ms=7, zorder=5)
+    ax.set_ylim(top=68)
 
 
 def save(fig, name):
@@ -149,7 +150,7 @@ def visual():
         for c, m in enumerate(STYLE):
             out, _, _ = transmit(image, profile_for(m, p), p, np.random.default_rng([1, r, c]))
             ax = axes[r, c]; ax.axis("off"); ax.imshow(out, cmap="gray", vmin=0, vmax=255)
-            if r == 0: ax.set_title(STYLE[m][3].replace("LDPC (896,512)", "LDPC"), fontsize=8)
+            if r == 0: ax.set_title(STYLE[m][3].replace(" (", "\n("), fontsize=7.5)
             ax.text(.5, -.04, f"{psnr(image, out):.1f} dB | SSIM {ssim(image, out):.2f}", transform=ax.transAxes,
                     ha="center", va="top", fontsize=7.5)
         axes[r, 0].text(-.08, .5, f"p = {p:g}", transform=axes[r, 0].transAxes, rotation=90, va="center", ha="right", fontsize=8.5)
@@ -160,8 +161,8 @@ def visual():
 def robustness():
     fig, axes = plt.subplots(1, 2, figsize=(7.2, 3), sharey=True)
     for ax, fam, c, eq in ((axes[0], "Hamming", ORANGE, "Hamming"), (axes[1], "LDPC", BLUE, "LDPC(896,512)")):
-        for m, ls, lab in ((f"UEP {fam}", "-", "UEP, adapted to p"), (f"UEPfixed {fam}", "-.", "UEP, fixed (designed at p=0.05)"),
-                           (f"Truncated {fam}", ":", "One code, weak planes dropped"), (eq, "--", "Equal protection")):
+        for m, ls, lab in ((f"UEP {fam}", "-", "Adaptive DP-UEP"), (f"UEPfixed {fam}", "-.", "Non-adaptive DP-UEP (designed at p = 0.05)"),
+                           (f"Truncated {fam}", ":", "Single code, weak planes dropped"), (eq, "--", "Equal protection")):
             y = np.array([pooled(m, p) for p in P_GRID])
             plot_psnr(ax, y, ls, c if "UEP" in m else GRAY, lab)
         axis_p(ax); ax.set_title(fam, loc="left", fontsize=9); ax.legend(fontsize=7)

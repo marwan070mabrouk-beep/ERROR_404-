@@ -72,3 +72,16 @@ for o in ([Hamming74()] * 8, allocate(HAMMING_MENU, hamming_ber(0.05))):
     ref, _, sent_ref = transmit(image, o, 0.0, rng)
     assert (out == ref).all() and sent == sent_ref <= 917504
 print("PASS  interleaver keeps the number of errors; error-free stream matches the BSC transmitter")
+
+from estimation_experiments import (N_PILOT, PILOT_BUDGET, blind_estimate, design_point,
+                                    failed_checks, pilot_estimate)
+from codes import LDPC
+c = LDPC(1024, 512)
+for p in (0.01, 0.05, 0.1):
+    x = c.encode(rng.integers(0, 2, 65536).astype(np.uint8))
+    y = x ^ (rng.random(x.size) < p)
+    assert abs(blind_estimate(*failed_checks([c], {0: y})) / p - 1) < 0.05
+    assert abs(pilot_estimate(rng.random(N_PILOT) < p) / p - 1) < 4 * ((1 - p) / (N_PILOT * p)) ** 0.5
+assert design_point(0.05) == 0.05 and design_point(0.0501) == 0.06 and design_point(0.3) == 0.15
+assert PILOT_BUDGET * image.size + N_PILOT <= 917504
+print("PASS  blind and pilot estimates of p; design point rounds up; pilots fit in the budget")

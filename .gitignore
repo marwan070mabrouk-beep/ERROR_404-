@@ -1,9 +1,7 @@
 __pycache__/
 *.pyc
-results/quick.csv
-results/run.log
 .venv/
-results/drone/quick.csv
-results/drone/run_log.txt
-results/fading/quick.csv
-results/fading/run_log.txt
+results/**/trials.csv
+results/**/quick.csv
+results/**/run_log.txt
+results/run.log

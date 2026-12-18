@@ -19,14 +19,14 @@ import matplotlib.pyplot as plt
 from fading_experiments import BURST, BURST_SWEEP, CHANNELS, IMAGE, METHODS, OUT, P_FADE
 from uep import ROOT
 
-LABEL = {"Uncoded": "Uncoded", "Hamming": "Hamming (7,4)", "UEP Hamming": "UEP adaptive, Hamming menu",
-         "LDPC(896,512)": "LDPC (896,512)", "UEP LDPC": "UEP adaptive, LDPC menu"}
+LABEL = {"Uncoded": "Uncoded", "Hamming": "Hamming (7,4)", "UEP Hamming": "Adaptive DP-UEP (Hamming menu)",
+         "LDPC(896,512)": "LDPC (896,512)", "UEP LDPC": "Adaptive DP-UEP (LDPC menu)"}
 STYLE = {"Uncoded": ("#666666", ":", "o"), "Hamming": ("#f47230", "--", "s"),
          "UEP Hamming": ("#f47230", "-", "s"), "LDPC(896,512)": ("#257de0", "--", "D"),
          "UEP LDPC": ("#257de0", "-", "D")}
 TITLE = {"BSC": "BSC (independent errors)", "GE": "Fading bursts, no interleaver",
          "GE+IL": "Fading bursts + interleaver"}
-CAP = 80
+CAP = 65
 plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.right": False,
                      "axes.grid": True, "grid.color": "#e4e4e0", "grid.linewidth": .6,
                      "axes.axisbelow": True, "savefig.dpi": 300, "savefig.bbox": "tight",
@@ -69,11 +69,11 @@ with open(OUT / "summary.csv", "w", newline="") as f:
 
 def draw(ax, xs, ys, method, ls=None, label=None, hollow=False):
     color, style, marker = STYLE[method]
-    y = np.array([min(v, CAP) for v in ys])
+    y = np.array([min(v, CAP + 1) for v in ys])      # above 65 dB: open triangle at 66, as in every PSNR plot
     ax.plot(xs, y, color=color, ls=ls or style, marker=marker, label=label,
             mfc="white" if hollow else color)
-    top = np.array(ys) >= CAP
-    ax.plot(np.array(xs)[top], y[top], ls="none", marker=marker, mfc="white", mec=color)
+    top = np.array(ys) > CAP
+    ax.plot(np.array(xs)[top], y[top], ls="none", marker="^", ms=7, mfc="white", mec=color, zorder=5)
 
 
 # ------------------------------------------------------------------ PSNR vs p
