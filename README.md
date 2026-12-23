@@ -1,5 +1,8 @@
 # ERROR 404: Unequal error protection for image transmission over a BSC
 
+## [📁 Open all project files on Google Drive](https://drive.google.com/drive/folders/1tM26WS1cDXtnQ1l9wGPY1tNcJpHAIN_0)
+Final paper, poster, references and appendix. The code and results are on this page.
+
 Every coded method sends at most 917,504 bits per 256 x 256 image (14 per pixel, rate 4/7).
 
 Paper: `paper/ERROR404_Finalpaper_revised.pdf` (Word source: `paper/ERROR404_Finalpaper_revised.docx`). The earlier (1008,506) LDPC version of this repository is kept under the git tag `v1-original-paper`.
