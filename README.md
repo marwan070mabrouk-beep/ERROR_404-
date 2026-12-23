@@ -8,7 +8,8 @@ Paper: `paper/ERROR404_Finalpaper_revised.pdf` (Word source: `paper/ERROR404_Fin
 | Double-click | What it does | Time |
 |---|---|---|
 | `START_DEMO.cmd` | Live window: choose image and p, press **Run** | about 6 s per run |
-| `RUN_TESTS.cmd` | Checks the simulator (6 tests) | about 1 min |
+| `REPEAT_EXPERIMENT.cmd` | Repeats one experiment (E1 to E8) and prints it next to the paper's number | 10 to 40 s |
+| `RUN_TESTS.cmd` | Checks the simulator (9 tests) | 1 to 3 min |
 | `RUN_FULL_EXPERIMENT.cmd` | All 11,120 trials, then all figures | about 50 min |
 
 Per-trial results (`trials.csv`) are not stored in the repository; each experiment script writes them again (every run is reproducible from its master seed), and the matching `*_figures.py` script then rebuilds the figures and summary tables in seconds. The summary tables used in the paper are stored in `results/`.
@@ -18,7 +19,9 @@ Per-trial results (`trials.csv`) are not stored in the repository; each experime
 |---|---|
 | `codes.py` | Repetition, Hamming (7,4), LDPC construction, encoder and belief-propagation decoder |
 | `uep.py` | Bit-planes, dynamic-programming UEP allocation, channel, PSNR, SSIM, MSE prediction |
+| `run_me.py` | Short example: open it and press **Run** (equal protection against our plan) |
 | `demo.py` | Live window |
+| `repeat.py` | Repeats one experiment with the original functions and seeds |
 | `test_simulation.py` | Correctness checks, run this first |
 | `calibrate.py` | Measures the LDPC error-rate table used by the allocator |
 | `experiments.py` | Full experiment, all cores (`--quick` for a short pass) |

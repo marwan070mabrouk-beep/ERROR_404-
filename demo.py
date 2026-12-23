@@ -9,7 +9,7 @@ from uep import (HAMMING_MENU, P_GRID, ROOT, allocate, hamming_ber, ldpc_ber,
                  ldpc_menu, psnr, ssim, to_planes, transmit)
 
 BG, CARD, INK, MUTED, BLUE, ORANGE = "#ffffff", "#f4f4f2", "#191919", "#666666", "#257de0", "#c8500f"
-TILE = 240
+TILE = 200
 
 
 class Demo:
@@ -20,7 +20,7 @@ class Demo:
         self.image = np.array(Image.open(ROOT / "images" / "mars.png"))
         bar = tk.Frame(root, bg=BG)
         bar.pack(fill="x", padx=16, pady=(12, 4))
-        self.choice = ttk.Combobox(bar, values=["mars", "cameraman", "moon", "coins", "Open a file..."],
+        self.choice = ttk.Combobox(bar, values=["mars", "flood", "cameraman", "moon", "coins", "Open a file..."],
                                    state="readonly", width=14, font=("Segoe UI", 12))
         self.choice.set("mars")
         self.choice.bind("<<ComboboxSelected>>", self.pick)
